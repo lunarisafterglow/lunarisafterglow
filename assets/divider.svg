@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40" role="img" aria-label="moon phase divider">
+  <defs>
+    <linearGradient id="l" x1="0" x2="1">
+      <stop offset="0" stop-color="#7cb8ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7cb8ff" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#7cb8ff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="m1"><rect width="1200" height="40" fill="#fff"/><circle cx="531" cy="17" r="8" fill="#000"/></mask>
+    <mask id="m2"><rect width="1200" height="40" fill="#fff"/><circle cx="569" cy="20" r="8" fill="#000"/></mask>
+    <mask id="m4"><rect width="1200" height="40" fill="#fff"/><circle cx="631" cy="20" r="8" fill="#000"/></mask>
+    <mask id="m5"><rect width="1200" height="40" fill="#fff"/><circle cx="669" cy="17" r="8" fill="#000"/></mask>
+  </defs>
+  <line x1="120" y1="20" x2="1080" y2="20" stroke="url(#l)" stroke-width="1"/>
+  <rect x="500" y="8" width="200" height="24" fill="#0a1428" opacity="0"/>
+  <g fill="#cfe4ff">
+    <circle cx="525" cy="20" r="7" mask="url(#m1)"/>
+    <circle cx="562" cy="20" r="7" mask="url(#m2)"/>
+    <circle cx="600" cy="20" r="8" fill="#eef6ff"/>
+    <circle cx="638" cy="20" r="7" mask="url(#m4)"/>
+    <circle cx="675" cy="20" r="7" mask="url(#m5)"/>
+  </g>
+</svg>

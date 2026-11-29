@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="until the next world">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#13305e" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0b1a3a"/>
+    </linearGradient>
+    <style>
+      .tw { animation: tw 4s ease-in-out infinite; }
+      .d1 { animation-delay: -1.2s; } .d2 { animation-delay: -2.5s; }
+      @keyframes tw { 0%,100% { opacity: .2 } 50% { opacity: 1 } }
+      text { font-family: 'Cormorant Garamond', 'Palatino Linotype', Palatino, Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="1200" height="140" rx="18" fill="url(#g)"/>
+  <g fill="#fff">
+    <circle class="tw"    cx="220"  cy="40"  r="1.1"/>
+    <circle class="tw d1" cx="380"  cy="96"  r="0.9"/>
+    <circle class="tw d2" cx="820"  cy="36"  r="1.2"/>
+    <circle class="tw"    cx="980"  cy="92"  r="0.9"/>
+    <circle class="tw d1" cx="1100" cy="56"  r="1.0"/>
+    <circle class="tw d2" cx="100"  cy="104" r="0.8"/>
+  </g>
+  <text x="600" y="72" font-size="22" font-style="italic" fill="#c4e0ff" text-anchor="middle">until the next world —</text>
+  <text x="600" y="102" font-size="13" fill="#7f9fc8" text-anchor="middle" letter-spacing="5">✦  LUNA HOSHIGURE  ✦</text>
+</svg>
