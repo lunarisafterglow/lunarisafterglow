@@ -114,16 +114,6 @@ currently:  learning the rules of this world, one commit at a time
 
 <img src="./assets/divider.svg" width="100%" />
 
-### ◐ &nbsp;Constellations
-
-<!-- Swap these for your own projects. -->
-| | Project | What it is |
-|:-:|:--|:--|
-| ☾ | **[project-one](https://github.com/lunarisafterglow)** | *A short line about the first thing you built here.* |
-| ✦ | **[project-two](https://github.com/lunarisafterglow)** | *Something you made just because it felt beautiful.* |
-| ✧ | **[project-three](https://github.com/lunarisafterglow)** | *An experiment still drifting in orbit.* |
-
-<img src="./assets/divider.svg" width="100%" />
 
 <div align="center">
 
