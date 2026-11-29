@@ -103,10 +103,6 @@ currently:  learning the rules of this world, one commit at a time
 
 <img width="88%" src="https://streak-stats.demolab.com?user=lunarisafterglow&hide_border=true&background=0a1428&ring=7cb8ff&fire=9fd0ff&currStreakNum=eef6ff&sideNums=c4e0ff&currStreakLabel=9fd0ff&sideLabels=a6c8ef&dates=6d8fb8&stroke=13305e" alt="streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lunarisafterglow&bg_color=0a1428&color=a6c8ef&line=7cb8ff&point=eef6ff&area=true&area_color=3b82f6&hide_border=true&custom_title=Footsteps%20Across%20Time" alt="activity" />
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=lunarisafterglow&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies" />
-
 <br/><br/>
 
 <sub><i>☄ a comet gathering the stardust of every day spent here</i></sub>
